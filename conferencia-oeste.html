@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Equipos y divisiones de la Conferencia Oeste de la NBA.">
+    <title>NBA | Conferencia Oeste</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+    <a class="saltear" href="#contenido-principal">Saltar al contenido</a>
+    <header class="encabezado-sitio">
+        <div class="container-fluid contenedor-encabezado">
+            <a class="marca" href="index.html" aria-label="NBA, volver al inicio">
+                <img src="img/logo-nba.png" alt="Logotipo de la NBA" width="42" height="58">
+                <span>NBA <small>DESDE LA CANCHA</small></span>
+            </a>
+            <button class="boton-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuNba" aria-controls="menuNba" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="offcanvas offcanvas-end menu-lateral" tabindex="-1" id="menuNba" aria-labelledby="tituloMenu">
+            <div class="offcanvas-header">
+                <div><p class="sobre-titulo mb-1">NAVEGACIÓN</p><h2 class="offcanvas-title" id="tituloMenu">Explorar el sitio</h2></div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p class="etiqueta-menu">Páginas principales</p>
+                <ul class="lista-menu"><li><a href="index.html" class="nav-link">Inicio</a></li><li><a href="historia.html" class="nav-link">Historia</a></li><li><a href="equipos.html" aria-current="page" class="nav-link active">Equipos</a></li><li><a href="campeones.html" class="nav-link">Campeones</a></li><li><a href="jugadores.html" class="nav-link">Jugadores destacados</a></li><li><a href="records.html" class="nav-link">Récords</a></li><li><a href="galeria.html" class="nav-link">Galería</a></li><li><a href="juego.html" class="nav-link">Juego</a></li></ul>
+                <p class="etiqueta-menu mt-4">Información</p>
+                <ul class="lista-menu"><li><a href="contacto.html" class="nav-link">Contacto</a></li><li><a href="alumno.html" class="nav-link">Alumno</a></li></ul>
+            </div>
+        </nav>
+    </header>
+
+    <button class="boton-dato" id="botonDato" type="button" aria-expanded="false" aria-controls="datoPapel" aria-label="Mostrar un dato curioso de la NBA">
+        <span aria-hidden="true">🏀</span>
+    </button>
+    <aside class="dato-papel" id="datoPapel" hidden role="status" aria-live="polite">
+        <button class="cerrar-dato" id="cerrarDato" type="button" aria-label="Cerrar dato curioso">×</button>
+        <p class="sobre-titulo">DATO DE LA NBA</p>
+        <p id="textoDato">Tocá la pelota para descubrir un dato curioso.</p>
+        <span class="marca-papel">NBA · DESDE LA CANCHA</span>
+    </aside>
+
+    <main id="contenido-principal">
+<section class="hero-pagina"><div class="container"><p class="sobre-titulo">ORGANIZACIÓN DE LA LIGA</p><h1>Conferencia Oeste</h1><p class="bajada">La Conferencia Oeste reúne quince franquicias distribuidas en las divisiones Noroeste, Pacífico y Sudoeste. Su clasificación se define a partir de los resultados de la temporada regular y del Play-In.</p></div></section><section class="container seccion-pagina"><div class="encabezado-seccion"><p class="sobre-titulo">ESTRUCTURA</p><h2>Tres divisiones, quince franquicias</h2><p class="texto-intro">Los equipos compiten dentro de su conferencia durante la temporada regular y se cruzan con los de la otra conferencia en partidos programados por la liga.</p></div><div class="row g-3"><div class="col-md-4"><div class="panel-division h-100"><p class="sobre-titulo">DIVISIÓN</p><h3>Noroeste</h3><ul><li><a href="equipos.html#team-denver-nuggets">Denver Nuggets</a></li><li><a href="equipos.html#team-minnesota-timberwolves">Minnesota Timberwolves</a></li><li><a href="equipos.html#team-oklahoma-city-thunder">Oklahoma City Thunder</a></li><li><a href="equipos.html#team-portland-trail-blazers">Portland Trail Blazers</a></li><li><a href="equipos.html#team-utah-jazz">Utah Jazz</a></li></ul></div></div><div class="col-md-4"><div class="panel-division h-100"><p class="sobre-titulo">DIVISIÓN</p><h3>Pacífico</h3><ul><li><a href="equipos.html#team-golden-state-warriors">Golden State Warriors</a></li><li><a href="equipos.html#team-la-clippers">LA Clippers</a></li><li><a href="equipos.html#team-los-angeles-lakers">Los Angeles Lakers</a></li><li><a href="equipos.html#team-phoenix-suns">Phoenix Suns</a></li><li><a href="equipos.html#team-sacramento-kings">Sacramento Kings</a></li></ul></div></div><div class="col-md-4"><div class="panel-division h-100"><p class="sobre-titulo">DIVISIÓN</p><h3>Sudoeste</h3><ul><li><a href="equipos.html#team-dallas-mavericks">Dallas Mavericks</a></li><li><a href="equipos.html#team-houston-rockets">Houston Rockets</a></li><li><a href="equipos.html#team-memphis-grizzlies">Memphis Grizzlies</a></li><li><a href="equipos.html#team-new-orleans-pelicans">New Orleans Pelicans</a></li><li><a href="equipos.html#team-san-antonio-spurs">San Antonio Spurs</a></li></ul></div></div></div></section>
+    <section class="container seccion-pagina bloque-destacado"><div><p class="sobre-titulo">CLASIFICACIÓN</p><h2>Del calendario a los playoffs</h2><p>Al terminar la temporada regular, los seis mejores equipos de cada conferencia clasifican directamente a los playoffs. Los equipos ubicados entre el séptimo y el décimo puesto disputan el torneo Play-In para definir los dos últimos lugares.</p><p>Los clasificados se enfrentan en series al mejor de siete partidos hasta definir al campeón de la conferencia.</p><a href="equipos.html" class="enlace-flecha">Volver al directorio de equipos ↗</a></div><div class="dato-grande"><strong>15</strong><span>equipos por conferencia</span></div></section>
+    <section class="container seccion-pagina"><a class="btn btn-outline-light" href="conferencia-este.html">Ver la Conferencia Este</a></section>
+    </main>
+    <footer class="pie-sitio">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <p class="mb-0">NBA · Desde la cancha <span class="separador-pie">|</span> Informática General 2026</p>
+            <div class="d-flex gap-3"><a href="contacto.html">Contacto</a><a href="alumno.html">Alumno</a><a href="index.html">Volver al inicio</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    
+</body>
+</html>

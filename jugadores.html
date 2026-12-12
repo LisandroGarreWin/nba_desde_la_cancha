@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jugadores destacados de la historia de la NBA y sus estilos de juego.">
+    <title>NBA | Jugadores destacados</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+    <a class="saltear" href="#contenido-principal">Saltar al contenido</a>
+    <header class="encabezado-sitio">
+        <div class="container-fluid contenedor-encabezado">
+            <a class="marca" href="index.html" aria-label="NBA, volver al inicio">
+                <img src="img/logo-nba.png" alt="Logotipo de la NBA" width="42" height="58">
+                <span>NBA <small>DESDE LA CANCHA</small></span>
+            </a>
+            <button class="boton-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuNba" aria-controls="menuNba" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="offcanvas offcanvas-end menu-lateral" tabindex="-1" id="menuNba" aria-labelledby="tituloMenu">
+            <div class="offcanvas-header">
+                <div><p class="sobre-titulo mb-1">NAVEGACIÓN</p><h2 class="offcanvas-title" id="tituloMenu">Explorar el sitio</h2></div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p class="etiqueta-menu">Páginas principales</p>
+                <ul class="lista-menu"><li><a href="index.html" class="nav-link">Inicio</a></li><li><a href="historia.html" class="nav-link">Historia</a></li><li><a href="equipos.html" class="nav-link">Equipos</a></li><li><a href="campeones.html" class="nav-link">Campeones</a></li><li><a href="jugadores.html" aria-current="page" class="nav-link active">Jugadores destacados</a></li><li><a href="records.html" class="nav-link">Récords</a></li><li><a href="galeria.html" class="nav-link">Galería</a></li><li><a href="juego.html" class="nav-link">Juego</a></li></ul>
+                <p class="etiqueta-menu mt-4">Información</p>
+                <ul class="lista-menu"><li><a href="contacto.html" class="nav-link">Contacto</a></li><li><a href="alumno.html" class="nav-link">Alumno</a></li></ul>
+            </div>
+        </nav>
+    </header>
+
+    <button class="boton-dato" id="botonDato" type="button" aria-expanded="false" aria-controls="datoPapel" aria-label="Mostrar un dato curioso de la NBA">
+        <span aria-hidden="true">🏀</span>
+    </button>
+    <aside class="dato-papel" id="datoPapel" hidden role="status" aria-live="polite">
+        <button class="cerrar-dato" id="cerrarDato" type="button" aria-label="Cerrar dato curioso">×</button>
+        <p class="sobre-titulo">DATO DE LA NBA</p>
+        <p id="textoDato">Tocá la pelota para descubrir un dato curioso.</p>
+        <span class="marca-papel">NBA · DESDE LA CANCHA</span>
+    </aside>
+
+    <main id="contenido-principal">
+<section class="hero-pagina"><div class="container"><p class="sobre-titulo">LAS FIGURAS DEL JUEGO</p><h1>Jugadores destacados</h1><p class="bajada">La NBA se construyó alrededor de generaciones de jugadores con estilos muy distintos. Esta selección reúne figuras de diferentes épocas y posiciones.</p></div></section><section class="container seccion-pagina"><div class="encabezado-seccion"><p class="sobre-titulo">LEYENDAS Y REFERENTES</p><h2>Diez jugadores que dejaron huella</h2><p class="texto-intro">La selección no es un ranking: cada jugador representa una forma diferente de influir en el juego.</p></div><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-michael-jordan.jpg" class="card-img-top imagen-tarjeta" alt="Michael Jordan" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Escolta · Chicago Bulls</h3><p class="card-text">Seis veces campeón y seis veces MVP de las Finales. Su impacto competitivo y cultural marcó la NBA de los años noventa.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-kareem-abdul-jabbar.jpg" class="card-img-top imagen-tarjeta" alt="Kareem Abdul-Jabbar" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Pívot · Bucks y Lakers</h3><p class="card-text">Seis veces MVP de temporada regular y dueño de uno de los movimientos más reconocibles: el skyhook.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-lebron-james.jpg" class="card-img-top imagen-tarjeta" alt="LeBron James" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Alero · Varias franquicias</h3><p class="card-text">Combinó anotación, creación de juego y longevidad. Es el máximo anotador histórico de la temporada regular.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-kobe-bryant.jpg" class="card-img-top imagen-tarjeta" alt="Kobe Bryant" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Escolta · Los Angeles Lakers</h3><p class="card-text">Cinco veces campeón, conocido por su técnica, competitividad y capacidad para resolver situaciones difíciles.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-magic-johnson.jpg" class="card-img-top imagen-tarjeta" alt="Magic Johnson" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Base · Los Angeles Lakers</h3><p class="card-text">Su visión de juego y su capacidad para acelerar el ataque fueron fundamentales en la etapa Showtime.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-larry-bird.jpg" class="card-img-top imagen-tarjeta" alt="Larry Bird" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Alero · Boston Celtics</h3><p class="card-text">Gran tirador y pasador. Su rivalidad con Magic Johnson fue central para la popularidad de la liga en los ochenta.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-shaquille-oneal.jpg" class="card-img-top imagen-tarjeta" alt="Shaquille O’Neal" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Pívot · Varias franquicias</h3><p class="card-text">Dominó cerca del aro gracias a su tamaño, potencia y capacidad para condicionar las defensas rivales.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-tim-duncan.jpg" class="card-img-top imagen-tarjeta" alt="Tim Duncan" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Ala-pívot · San Antonio Spurs</h3><p class="card-text">Cinco veces campeón. Su juego se destacó por la eficiencia, la defensa y la regularidad.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-stephen-curry.jpg" class="card-img-top imagen-tarjeta" alt="Stephen Curry" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Base · Golden State Warriors</h3><p class="card-text">Cambió la escala del lanzamiento de tres puntos y fue una pieza central de la dinastía de Golden State.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/figura-kevin-durant.jpg" class="card-img-top imagen-tarjeta" alt="Kevin Durant" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">FIGURA HISTÓRICA</span><h3 class="card-title">Alero · Varias franquicias</h3><p class="card-text">Anotador de gran altura y técnica, capaz de crear tiros por encima de defensores de distintas posiciones.</p></div>
+    </div></article></div></section><section class="container seccion-pagina"><div class="row g-3"><div class="col-md-6"><a class="tarjeta-enlace tarjeta-enlace-corta" href="mvps.html"><span class="numero-card">01</span><h3>Los MVPs</h3><p>El premio al jugador más valioso y algunos de sus ganadores.</p><span class="flecha-card">Ver subpágina ↗</span></a></div><div class="col-md-6"><a class="tarjeta-enlace tarjeta-enlace-corta" href="jugadores-promesa.html"><span class="numero-card">02</span><h3>Jugadores promesa</h3><p>Jóvenes talentos para seguir durante las próximas temporadas.</p><span class="flecha-card">Ver subpágina ↗</span></a></div></div></section>
+    </main>
+    <footer class="pie-sitio">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <p class="mb-0">NBA · Desde la cancha <span class="separador-pie">|</span> Informática General 2026</p>
+            <div class="d-flex gap-3"><a href="contacto.html">Contacto</a><a href="alumno.html">Alumno</a><a href="index.html">Volver al inicio</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    
+</body>
+</html>

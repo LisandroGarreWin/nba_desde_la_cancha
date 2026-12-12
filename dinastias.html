@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dinastías históricas de la NBA: Celtics, Lakers, Bulls, Spurs y Warriors.">
+    <title>NBA | Dinastías</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+    <a class="saltear" href="#contenido-principal">Saltar al contenido</a>
+    <header class="encabezado-sitio">
+        <div class="container-fluid contenedor-encabezado">
+            <a class="marca" href="index.html" aria-label="NBA, volver al inicio">
+                <img src="img/logo-nba.png" alt="Logotipo de la NBA" width="42" height="58">
+                <span>NBA <small>DESDE LA CANCHA</small></span>
+            </a>
+            <button class="boton-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuNba" aria-controls="menuNba" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="offcanvas offcanvas-end menu-lateral" tabindex="-1" id="menuNba" aria-labelledby="tituloMenu">
+            <div class="offcanvas-header">
+                <div><p class="sobre-titulo mb-1">NAVEGACIÓN</p><h2 class="offcanvas-title" id="tituloMenu">Explorar el sitio</h2></div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p class="etiqueta-menu">Páginas principales</p>
+                <ul class="lista-menu"><li><a href="index.html" class="nav-link">Inicio</a></li><li><a href="historia.html" class="nav-link">Historia</a></li><li><a href="equipos.html" class="nav-link">Equipos</a></li><li><a href="campeones.html" aria-current="page" class="nav-link active">Campeones</a></li><li><a href="jugadores.html" class="nav-link">Jugadores destacados</a></li><li><a href="records.html" class="nav-link">Récords</a></li><li><a href="galeria.html" class="nav-link">Galería</a></li><li><a href="juego.html" class="nav-link">Juego</a></li></ul>
+                <p class="etiqueta-menu mt-4">Información</p>
+                <ul class="lista-menu"><li><a href="contacto.html" class="nav-link">Contacto</a></li><li><a href="alumno.html" class="nav-link">Alumno</a></li></ul>
+            </div>
+        </nav>
+    </header>
+
+    <button class="boton-dato" id="botonDato" type="button" aria-expanded="false" aria-controls="datoPapel" aria-label="Mostrar un dato curioso de la NBA">
+        <span aria-hidden="true">🏀</span>
+    </button>
+    <aside class="dato-papel" id="datoPapel" hidden role="status" aria-live="polite">
+        <button class="cerrar-dato" id="cerrarDato" type="button" aria-label="Cerrar dato curioso">×</button>
+        <p class="sobre-titulo">DATO DE LA NBA</p>
+        <p id="textoDato">Tocá la pelota para descubrir un dato curioso.</p>
+        <span class="marca-papel">NBA · DESDE LA CANCHA</span>
+    </aside>
+
+    <main id="contenido-principal">
+<section class="hero-pagina"><div class="container"><p class="sobre-titulo">CAMPEONATOS Y CONTINUIDAD</p><h1>Las grandes dinastías</h1><p class="bajada">Una dinastía se construye cuando un equipo logra sostener una identidad competitiva y ganar durante varias temporadas. Estas son algunas de las etapas más recordadas.</p></div></section><section class="container seccion-pagina"><div class="encabezado-seccion"><p class="sobre-titulo">EQUIPOS QUE MARCARON ÉPOCA</p><h2>Siete etapas para recordar</h2><p class="texto-intro">No todas las dinastías fueron iguales: algunas dominaron desde la defensa, otras desde el talento individual y otras desde una manera distinta de mover la pelota.</p></div><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-celtics-anos-sesenta.jpg" class="card-img-top imagen-tarjeta" alt="Boston Celtics de los años sesenta" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Celtics · 1957–1969</h3><p class="card-text">Con Bill Russell como referencia defensiva, Boston ganó once campeonatos en trece temporadas.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-lakers-showtime.jpg" class="card-img-top imagen-tarjeta" alt="Los Angeles Lakers de la etapa Showtime" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Lakers · Años ochenta</h3><p class="card-text">El equipo de Magic Johnson se destacó por su velocidad, transiciones y juego colectivo.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-bulls-anos-noventa.jpg" class="card-img-top imagen-tarjeta" alt="Chicago Bulls celebrando uno de sus títulos de los noventa" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Bulls · 1991–1998</h3><p class="card-text">Con Michael Jordan y Scottie Pippen, Chicago consiguió dos tricampeonatos durante la década.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-spurs-2000.jpg" class="card-img-top imagen-tarjeta" alt="San Antonio Spurs en la etapa campeona de los años 2000" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Spurs · 1999–2014</h3><p class="card-text">La continuidad de Tim Duncan, Tony Parker, Manu Ginóbili y Gregg Popovich sostuvo una etapa de cinco títulos.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-lakers-2000.jpg" class="card-img-top imagen-tarjeta" alt="Los Angeles Lakers de Shaquille O’Neal y Kobe Bryant" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Lakers · 2000–2002</h3><p class="card-text">La dupla interior-exterior fue clave para conseguir tres campeonatos consecutivos.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-warriors-2010.jpg" class="card-img-top imagen-tarjeta" alt="Golden State Warriors levantando un trofeo" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Warriors · 2015–2022</h3><p class="card-text">Stephen Curry, Klay Thompson y Draymond Green lideraron una etapa que cambió la importancia del triple.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/dinastia-pistons-1989.jpg" class="card-img-top imagen-tarjeta" alt="Boston Celtics festejando el campeonato de 2024" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">ETAPA HISTÓRICA</span><h3 class="card-title">Pistons · 1989–1990</h3><p class="card-text">Detroit consiguió dos campeonatos consecutivos con una identidad basada en la intensidad física y el trabajo defensivo.</p></div>
+    </div></article></div></section><section class="container seccion-pagina"><a class="btn btn-outline-light" href="campeones.html">Volver a Campeones</a></section>
+    </main>
+    <footer class="pie-sitio">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <p class="mb-0">NBA · Desde la cancha <span class="separador-pie">|</span> Informática General 2026</p>
+            <div class="d-flex gap-3"><a href="contacto.html">Contacto</a><a href="alumno.html">Alumno</a><a href="index.html">Volver al inicio</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sitio sobre la NBA: historia, equipos, campeones, jugadores, récords, galería y juego.">
+    <title>NBA | Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+    <a class="saltear" href="#contenido-principal">Saltar al contenido</a>
+    <header class="encabezado-sitio">
+        <div class="container-fluid contenedor-encabezado">
+            <a class="marca" href="index.html" aria-label="NBA, volver al inicio">
+                <img src="img/logo-nba.png" alt="Logotipo de la NBA" width="42" height="58">
+                <span>NBA <small>DESDE LA CANCHA</small></span>
+            </a>
+            <button class="boton-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuNba" aria-controls="menuNba" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="offcanvas offcanvas-end menu-lateral" tabindex="-1" id="menuNba" aria-labelledby="tituloMenu">
+            <div class="offcanvas-header">
+                <div><p class="sobre-titulo mb-1">NAVEGACIÓN</p><h2 class="offcanvas-title" id="tituloMenu">Explorar el sitio</h2></div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p class="etiqueta-menu">Páginas principales</p>
+                <ul class="lista-menu"><li><a href="index.html" aria-current="page" class="nav-link active">Inicio</a></li><li><a href="historia.html" class="nav-link">Historia</a></li><li><a href="equipos.html" class="nav-link">Equipos</a></li><li><a href="campeones.html" class="nav-link">Campeones</a></li><li><a href="jugadores.html" class="nav-link">Jugadores destacados</a></li><li><a href="records.html" class="nav-link">Récords</a></li><li><a href="galeria.html" class="nav-link">Galería</a></li><li><a href="juego.html" class="nav-link">Juego</a></li></ul>
+                <p class="etiqueta-menu mt-4">Información</p>
+                <ul class="lista-menu"><li><a href="contacto.html" class="nav-link">Contacto</a></li><li><a href="alumno.html" class="nav-link">Alumno</a></li></ul>
+            </div>
+        </nav>
+    </header>
+
+    <button class="boton-dato" id="botonDato" type="button" aria-expanded="false" aria-controls="datoPapel" aria-label="Mostrar un dato curioso de la NBA">
+        <span aria-hidden="true">🏀</span>
+    </button>
+    <aside class="dato-papel" id="datoPapel" hidden role="status" aria-live="polite">
+        <button class="cerrar-dato" id="cerrarDato" type="button" aria-label="Cerrar dato curioso">×</button>
+        <p class="sobre-titulo">DATO DE LA NBA</p>
+        <p id="textoDato">Tocá la pelota para descubrir un dato curioso.</p>
+        <span class="marca-papel">NBA · DESDE LA CANCHA</span>
+    </aside>
+
+    <main id="contenido-principal">
+<section class="hero-pagina"><div class="container"><p class="sobre-titulo">BÁSQUET · HISTORIA · CULTURA</p><h1>La NBA, desde la cancha</h1><p class="bajada">Un recorrido por los equipos, las figuras, los campeonatos y los momentos que construyeron la liga de básquet más conocida del mundo.</p><a class="btn btn-rojo btn-lg mt-3" href="equipos.html">Conocer los equipos</a></div></section>
+<section class="container bloque-portada">
+    <div class="row g-4 align-items-center">
+        <div class="col-lg-7"><img src="img/portada-basquet.jpg" class="imagen-portada" alt="Partido de básquet profesional en una cancha iluminada" fetchpriority="high"></div>
+        <div class="col-lg-5"><p class="sobre-titulo">UNA LIGA, MUCHAS HISTORIAS</p><h2>Más que un resultado</h2><p>La NBA reúne competencia, espectáculo y cultura. En este sitio podés conocer cómo nació, qué equipos la forman, quiénes dejaron su marca y cuáles son los partidos que quedaron en la memoria.</p><p>La información está organizada para recorrerla por temas y profundizar en cada sección.</p></div>
+    </div>
+</section>
+<section class="container seccion-pagina">
+    <div class="encabezado-seccion"><p class="sobre-titulo">RECORRIDOS PRINCIPALES</p><h2>Elegí por dónde empezar</h2><p class="texto-intro">Seis secciones para conocer la liga y sus protagonistas.</p></div>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
+        <div class="col"><a class="tarjeta-enlace" href="historia.html"><span class="numero-card">01</span><h3>Historia</h3><p>Desde la BAA de 1946 hasta la NBA actual.</p><span class="flecha-card">Explorar historia ↗</span></a></div>
+        <div class="col"><a class="tarjeta-enlace" href="equipos.html"><span class="numero-card">02</span><h3>Equipos</h3><p>Las treinta franquicias, sus ciudades y conferencias.</p><span class="flecha-card">Ver equipos ↗</span></a></div>
+        <div class="col"><a class="tarjeta-enlace" href="campeones.html"><span class="numero-card">03</span><h3>Campeones</h3><p>Los títulos que definieron cada temporada.</p><span class="flecha-card">Ver campeones ↗</span></a></div>
+        <div class="col"><a class="tarjeta-enlace" href="jugadores.html"><span class="numero-card">04</span><h3>Jugadores destacados</h3><p>Figuras que cambiaron el juego y dejaron su huella.</p><span class="flecha-card">Conocer figuras ↗</span></a></div>
+        <div class="col"><a class="tarjeta-enlace" href="records.html"><span class="numero-card">05</span><h3>Récords</h3><p>Marcas individuales que siguen siendo referencia.</p><span class="flecha-card">Ver récords ↗</span></a></div>
+        <div class="col"><a class="tarjeta-enlace" href="galeria.html"><span class="numero-card">06</span><h3>Galería</h3><p>Una selección de imágenes de momentos icónicos.</p><span class="flecha-card">Abrir galería ↗</span></a></div>
+    </div>
+</section>
+<section class="franja-juego"><div class="container d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3"><div><p class="sobre-titulo">PONÉ A PRUEBA LO QUE SABÉS</p><h2>¿Cuánto conocés de la NBA?</h2><p class="mb-0">Diez preguntas, treinta posibles consignas y tiempo para responder.</p></div><a href="juego.html" class="btn btn-dorado btn-lg">Jugar al desafío</a></div></section>
+
+    </main>
+    <footer class="pie-sitio">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <p class="mb-0">NBA · Desde la cancha <span class="separador-pie">|</span> Informática General 2026</p>
+            <div class="d-flex gap-3"><a href="contacto.html">Contacto</a><a href="alumno.html">Alumno</a><a href="index.html">Volver al inicio</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    
+</body>
+</html>

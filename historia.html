@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Historia de la NBA: nacimiento de la BAA, cambios de reglas y expansión internacional.">
+    <title>NBA | Historia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+    <a class="saltear" href="#contenido-principal">Saltar al contenido</a>
+    <header class="encabezado-sitio">
+        <div class="container-fluid contenedor-encabezado">
+            <a class="marca" href="index.html" aria-label="NBA, volver al inicio">
+                <img src="img/logo-nba.png" alt="Logotipo de la NBA" width="42" height="58">
+                <span>NBA <small>DESDE LA CANCHA</small></span>
+            </a>
+            <button class="boton-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuNba" aria-controls="menuNba" aria-label="Abrir menú de navegación">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="offcanvas offcanvas-end menu-lateral" tabindex="-1" id="menuNba" aria-labelledby="tituloMenu">
+            <div class="offcanvas-header">
+                <div><p class="sobre-titulo mb-1">NAVEGACIÓN</p><h2 class="offcanvas-title" id="tituloMenu">Explorar el sitio</h2></div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <p class="etiqueta-menu">Páginas principales</p>
+                <ul class="lista-menu"><li><a href="index.html" class="nav-link">Inicio</a></li><li><a href="historia.html" aria-current="page" class="nav-link active">Historia</a></li><li><a href="equipos.html" class="nav-link">Equipos</a></li><li><a href="campeones.html" class="nav-link">Campeones</a></li><li><a href="jugadores.html" class="nav-link">Jugadores destacados</a></li><li><a href="records.html" class="nav-link">Récords</a></li><li><a href="galeria.html" class="nav-link">Galería</a></li><li><a href="juego.html" class="nav-link">Juego</a></li></ul>
+                <p class="etiqueta-menu mt-4">Información</p>
+                <ul class="lista-menu"><li><a href="contacto.html" class="nav-link">Contacto</a></li><li><a href="alumno.html" class="nav-link">Alumno</a></li></ul>
+            </div>
+        </nav>
+    </header>
+
+    <button class="boton-dato" id="botonDato" type="button" aria-expanded="false" aria-controls="datoPapel" aria-label="Mostrar un dato curioso de la NBA">
+        <span aria-hidden="true">🏀</span>
+    </button>
+    <aside class="dato-papel" id="datoPapel" hidden role="status" aria-live="polite">
+        <button class="cerrar-dato" id="cerrarDato" type="button" aria-label="Cerrar dato curioso">×</button>
+        <p class="sobre-titulo">DATO DE LA NBA</p>
+        <p id="textoDato">Tocá la pelota para descubrir un dato curioso.</p>
+        <span class="marca-papel">NBA · DESDE LA CANCHA</span>
+    </aside>
+
+    <main id="contenido-principal">
+<section class="hero-pagina"><div class="container"><p class="sobre-titulo">ORIGEN Y EVOLUCIÓN</p><h1>La historia de la NBA</h1><p class="bajada">La liga no nació con el formato que conocemos hoy. Cambió de nombre, incorporó equipos, modificó reglas y se expandió hasta convertirse en una competencia internacional.</p></div></section><section class="container seccion-pagina"><div class="encabezado-seccion"><p class="sobre-titulo">LÍNEA DE TIEMPO</p><h2>Momentos que marcaron el recorrido</h2><p class="texto-intro">Una selección de cambios deportivos e institucionales que ayudan a entender cómo evolucionó la liga.</p></div><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-1946-baa.jpg" class="card-img-top imagen-tarjeta" alt="Equipo de básquet profesional de la década de 1940" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">1946 · El comienzo</h3><p class="card-text">La liga nació como Basketball Association of America (BAA), con equipos de grandes ciudades de Estados Unidos.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-primer-partido.jpg" class="card-img-top imagen-tarjeta" alt="Partido histórico entre Toronto Huskies y New York Knickerbockers" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">Primer partido</h3><p class="card-text">El 1 de noviembre de 1946 se enfrentaron Toronto Huskies y New York Knickerbockers, en el primer encuentro de la BAA.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-reloj-24-segundos.jpg" class="card-img-top imagen-tarjeta" alt="Reloj de posesión de básquet" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">1954 · El reloj de 24 segundos</h3><p class="card-text">La introducción del reloj de posesión aceleró el ritmo y ayudó a evitar que los equipos conservaran la pelota sin atacar.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-magic-bird.jpg" class="card-img-top imagen-tarjeta" alt="Magic Johnson y Larry Bird enfrentándose en un partido" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">Años ochenta · Una rivalidad decisiva</h3><p class="card-text">Magic Johnson y Larry Bird protagonizaron una rivalidad que volvió a poner a la NBA en el centro de la cultura deportiva.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-era-global.jpg" class="card-img-top imagen-tarjeta" alt="Jugadores de distintos países compitiendo en la NBA" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">La expansión internacional</h3><p class="card-text">La liga amplió su alcance y recibió cada vez más jugadores de otros países, incorporando estilos y públicos diversos.</p></div>
+    </div></article><article class="col"><div class="card tarjeta-contenido h-100" >
+        <img src="img/historia-era-moderna.jpg" class="card-img-top imagen-tarjeta" alt="Partido NBA contemporáneo en un estadio lleno" loading="lazy">
+        <div class="card-body"><span class="etiqueta-card">LÍNEA DE TIEMPO</span><h3 class="card-title">La NBA actual</h3><p class="card-text">El juego contemporáneo combina espacios, velocidad, análisis estadístico y una presencia global mucho mayor.</p></div>
+    </div></article></div></section>
+<section class="container seccion-pagina bloque-destacado"><div><p class="sobre-titulo">DEL REGLAMENTO A LA CANCHA</p><h2>El juego también cambió</h2><p>La incorporación del reloj de posesión, la línea de tres puntos y la expansión de las plantillas internacionales transformaron la manera de atacar y defender. La historia de la NBA también puede leerse a través de las reglas que cambiaron el básquet.</p><a href="como-se-juega.html" class="enlace-flecha">Ver cómo se juega ↗</a></div><div class="dato-grande"><strong>30</strong><span>franquicias en la liga</span></div></section>
+    </main>
+    <footer class="pie-sitio">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <p class="mb-0">NBA · Desde la cancha <span class="separador-pie">|</span> Informática General 2026</p>
+            <div class="d-flex gap-3"><a href="contacto.html">Contacto</a><a href="alumno.html">Alumno</a><a href="index.html">Volver al inicio</a></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    
+</body>
+</html>

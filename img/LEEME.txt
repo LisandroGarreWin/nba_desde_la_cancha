@@ -1,0 +1,429 @@
+NBA SITIO - LISTA DE IMÁGENES
+Guardá todos los archivos de esta lista dentro de esta misma carpeta: img/.
+Usá exactamente estos nombres, en minúscula y con la extensión indicada. No cambies los nombres en el HTML.
+No se cargan fotografías desde internet en el sitio: todas las etiquetas img apuntan a archivos locales.
+Para equipos buscá logos PNG transparentes. Para fotos, descargá JPG horizontales siempre que sea posible.
+Elegí imágenes con buena resolución y revisá que puedas utilizarlas en un trabajo académico. Registrá la fuente de cada recurso para la documentación.
+
+LOGO Y PORTADA
+01. logo-nba.png
+    Qué buscar: Logotipo vertical oficial de la NBA, preferentemente PNG con fondo transparente.
+    Se usa en: Cabecera compartida de todas las páginas.
+
+02. portada-basquet.jpg
+    Qué buscar: Fotografía horizontal de una cancha NBA vista desde un ángulo bajo, con jugadores en acción y espacio libre para el título.
+    Se usa en: Portada de index.html.
+
+
+HISTORIA
+03. historia-1946-baa.jpg
+    Qué buscar: Fotografía de un partido de la Basketball Association of America de 1946.
+    Se usa en: Historia: nacimiento de la liga.
+
+04. historia-primer-partido.jpg
+    Qué buscar: Imagen histórica de Toronto Huskies contra New York Knickerbockers, primer partido de la BAA.
+    Se usa en: Historia: primer encuentro.
+
+05. historia-reloj-24-segundos.jpg
+    Qué buscar: Fotografía antigua de un reloj de posesión de 24 segundos o de su incorporación al básquet.
+    Se usa en: Historia: cambio de ritmo del juego.
+
+06. historia-magic-bird.jpg
+    Qué buscar: Fotografía de Magic Johnson y Larry Bird enfrentándose en los años ochenta.
+    Se usa en: Historia: rivalidad de los años ochenta.
+
+07. historia-era-global.jpg
+    Qué buscar: Fotografía de un partido internacional de NBA o de jugadores de distintos países en la liga.
+    Se usa en: Historia: expansión internacional.
+
+08. historia-era-moderna.jpg
+    Qué buscar: Fotografía panorámica de un partido NBA actual, con tribunas y pantalla del estadio.
+    Se usa en: Historia: etapa contemporánea.
+
+
+LOGOS DE LOS 30 EQUIPOS
+09. equipo-boston-celtics.png
+    Qué buscar: Logo oficial de Boston Celtics, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Boston Celtics.
+
+10. equipo-brooklyn-nets.png
+    Qué buscar: Logo oficial de Brooklyn Nets, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Brooklyn Nets.
+
+11. equipo-new-york-knicks.png
+    Qué buscar: Logo oficial de New York Knicks, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de New York Knicks.
+
+12. equipo-philadelphia-76ers.png
+    Qué buscar: Logo oficial de Philadelphia 76ers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Philadelphia 76ers.
+
+13. equipo-toronto-raptors.png
+    Qué buscar: Logo oficial de Toronto Raptors, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Toronto Raptors.
+
+14. equipo-chicago-bulls.png
+    Qué buscar: Logo oficial de Chicago Bulls, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Chicago Bulls.
+
+15. equipo-cleveland-cavaliers.png
+    Qué buscar: Logo oficial de Cleveland Cavaliers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Cleveland Cavaliers.
+
+16. equipo-detroit-pistons.png
+    Qué buscar: Logo oficial de Detroit Pistons, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Detroit Pistons.
+
+17. equipo-indiana-pacers.png
+    Qué buscar: Logo oficial de Indiana Pacers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Indiana Pacers.
+
+18. equipo-milwaukee-bucks.png
+    Qué buscar: Logo oficial de Milwaukee Bucks, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Milwaukee Bucks.
+
+19. equipo-atlanta-hawks.png
+    Qué buscar: Logo oficial de Atlanta Hawks, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Atlanta Hawks.
+
+20. equipo-charlotte-hornets.png
+    Qué buscar: Logo oficial de Charlotte Hornets, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Charlotte Hornets.
+
+21. equipo-miami-heat.png
+    Qué buscar: Logo oficial de Miami Heat, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Miami Heat.
+
+22. equipo-orlando-magic.png
+    Qué buscar: Logo oficial de Orlando Magic, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Orlando Magic.
+
+23. equipo-washington-wizards.png
+    Qué buscar: Logo oficial de Washington Wizards, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Washington Wizards.
+
+24. equipo-denver-nuggets.png
+    Qué buscar: Logo oficial de Denver Nuggets, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Denver Nuggets.
+
+25. equipo-minnesota-timberwolves.png
+    Qué buscar: Logo oficial de Minnesota Timberwolves, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Minnesota Timberwolves.
+
+26. equipo-oklahoma-city-thunder.png
+    Qué buscar: Logo oficial de Oklahoma City Thunder, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Oklahoma City Thunder.
+
+27. equipo-portland-trail-blazers.png
+    Qué buscar: Logo oficial de Portland Trail Blazers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Portland Trail Blazers.
+
+28. equipo-utah-jazz.png
+    Qué buscar: Logo oficial de Utah Jazz, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Utah Jazz.
+
+29. equipo-golden-state-warriors.png
+    Qué buscar: Logo oficial de Golden State Warriors, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Golden State Warriors.
+
+30. equipo-la-clippers.png
+    Qué buscar: Logo oficial de LA Clippers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de LA Clippers.
+
+31. equipo-los-angeles-lakers.png
+    Qué buscar: Logo oficial de Los Angeles Lakers, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Los Angeles Lakers.
+
+32. equipo-phoenix-suns.png
+    Qué buscar: Logo oficial de Phoenix Suns, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Phoenix Suns.
+
+33. equipo-sacramento-kings.png
+    Qué buscar: Logo oficial de Sacramento Kings, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Sacramento Kings.
+
+34. equipo-dallas-mavericks.png
+    Qué buscar: Logo oficial de Dallas Mavericks, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Dallas Mavericks.
+
+35. equipo-houston-rockets.png
+    Qué buscar: Logo oficial de Houston Rockets, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Houston Rockets.
+
+36. equipo-memphis-grizzlies.png
+    Qué buscar: Logo oficial de Memphis Grizzlies, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de Memphis Grizzlies.
+
+37. equipo-new-orleans-pelicans.png
+    Qué buscar: Logo oficial de New Orleans Pelicans, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de New Orleans Pelicans.
+
+38. equipo-san-antonio-spurs.png
+    Qué buscar: Logo oficial de San Antonio Spurs, en PNG transparente y sin fondo.
+    Se usa en: Equipos: ficha de San Antonio Spurs.
+
+
+CAMPEONES
+39. campeones-trofeo-larry-obrien.jpg
+    Qué buscar: Fotografía nítida del trofeo Larry O’Brien en una celebración de campeonato.
+    Se usa en: Campeones: presentación del título NBA.
+
+
+JUGADORES DESTACADOS
+40. figura-michael-jordan.jpg
+    Qué buscar: Retrato de Michael Jordan con camiseta de Chicago Bulls, distinto a cualquier foto de la galería.
+    Se usa en: Jugadores destacados: Michael Jordan.
+
+41. figura-kareem-abdul-jabbar.jpg
+    Qué buscar: Retrato de Kareem Abdul-Jabbar durante su etapa como jugador.
+    Se usa en: Jugadores destacados: Kareem Abdul-Jabbar.
+
+42. figura-lebron-james.jpg
+    Qué buscar: Retrato de LeBron James en un partido, con camiseta de Los Angeles Lakers.
+    Se usa en: Jugadores destacados: LeBron James.
+
+43. figura-kobe-bryant.jpg
+    Qué buscar: Retrato de Kobe Bryant con camiseta de Los Angeles Lakers.
+    Se usa en: Jugadores destacados: Kobe Bryant.
+
+44. figura-magic-johnson.jpg
+    Qué buscar: Retrato de Magic Johnson con camiseta de Los Angeles Lakers.
+    Se usa en: Jugadores destacados: Magic Johnson.
+
+45. figura-larry-bird.jpg
+    Qué buscar: Retrato de Larry Bird con camiseta de Boston Celtics.
+    Se usa en: Jugadores destacados: Larry Bird.
+
+46. figura-shaquille-oneal.jpg
+    Qué buscar: Retrato de Shaquille O’Neal durante su etapa como jugador.
+    Se usa en: Jugadores destacados: Shaquille O’Neal.
+
+47. figura-tim-duncan.jpg
+    Qué buscar: Retrato de Tim Duncan con camiseta de San Antonio Spurs.
+    Se usa en: Jugadores destacados: Tim Duncan.
+
+48. figura-stephen-curry.jpg
+    Qué buscar: Retrato de Stephen Curry con camiseta de Golden State Warriors.
+    Se usa en: Jugadores destacados: Stephen Curry.
+
+49. figura-kevin-durant.jpg
+    Qué buscar: Retrato de Kevin Durant en un partido.
+    Se usa en: Jugadores destacados: Kevin Durant.
+
+
+MVP
+50. mvp-shai-gilgeous-alexander.jpg
+    Qué buscar: Fotografía de Shai Gilgeous-Alexander levantando el premio o jugando con Oklahoma City.
+    Se usa en: MVPs: ganador de 2025 y 2026.
+
+51. mvp-nikola-jokic.jpg
+    Qué buscar: Fotografía de Nikola Jokić con Denver Nuggets.
+    Se usa en: MVPs: ganador en distintas temporadas.
+
+52. mvp-joel-embiid.jpg
+    Qué buscar: Fotografía de Joel Embiid con Philadelphia 76ers.
+    Se usa en: MVPs: ganador 2023.
+
+53. mvp-giannis-antetokounmpo.jpg
+    Qué buscar: Fotografía de Giannis Antetokounmpo con Milwaukee Bucks.
+    Se usa en: MVPs: ganador 2019 y 2020.
+
+54. mvp-james-harden.jpg
+    Qué buscar: Fotografía de James Harden con Houston Rockets.
+    Se usa en: MVPs: ganador 2018.
+
+55. mvp-russell-westbrook.jpg
+    Qué buscar: Fotografía de Russell Westbrook con Oklahoma City Thunder.
+    Se usa en: MVPs: ganador 2017.
+
+
+DINASTÍAS
+56. dinastia-celtics-anos-sesenta.jpg
+    Qué buscar: Foto de Boston Celtics de la etapa de Bill Russell, años sesenta.
+    Se usa en: Dinastías: Celtics de los sesenta.
+
+57. dinastia-lakers-showtime.jpg
+    Qué buscar: Foto de Los Angeles Lakers de la etapa Showtime, años ochenta.
+    Se usa en: Dinastías: Lakers de Magic Johnson.
+
+58. dinastia-bulls-anos-noventa.jpg
+    Qué buscar: Foto de Chicago Bulls de los años noventa en una celebración de campeonato.
+    Se usa en: Dinastías: Bulls de Michael Jordan.
+
+59. dinastia-spurs-2000.jpg
+    Qué buscar: Foto de San Antonio Spurs durante su etapa campeona de los años 2000.
+    Se usa en: Dinastías: Spurs de Duncan, Parker y Ginóbili.
+
+60. dinastia-lakers-2000.jpg
+    Qué buscar: Foto de Los Angeles Lakers campeones de comienzos de los 2000.
+    Se usa en: Dinastías: Lakers de Shaq y Kobe.
+
+61. dinastia-warriors-2010.jpg
+    Qué buscar: Foto de Golden State Warriors en una de sus celebraciones de campeonato de 2015 a 2022.
+    Se usa en: Dinastías: Warriors de Curry.
+
+62. dinastia-pistons-1989.jpg
+    Qué buscar: Foto de Detroit Pistons celebrando uno de sus campeonatos de fines de los años ochenta.
+    Se usa en: Dinastías: Pistons de 1989 y 1990.
+
+
+RÉCORDS
+63. record-lebron-anotacion.jpg
+    Qué buscar: Fotografía de LeBron James lanzando al aro, diferente al retrato de jugadores destacados.
+    Se usa en: Récords: máximo anotador histórico de temporada regular.
+
+64. record-wilt-100-puntos.jpg
+    Qué buscar: Fotografía histórica de Wilt Chamberlain, idealmente relacionada con su partido de 100 puntos.
+    Se usa en: Récords: máximo puntaje en un partido.
+
+65. record-stockton-asistencias.jpg
+    Qué buscar: Fotografía de John Stockton dando un pase con Utah Jazz.
+    Se usa en: Récords: asistencias de carrera.
+
+66. record-stockton-robos.jpg
+    Qué buscar: Otra fotografía distinta de John Stockton defendiendo o interceptando un pase.
+    Se usa en: Récords: robos de carrera.
+
+67. record-wilt-rebotes.jpg
+    Qué buscar: Fotografía distinta de Wilt Chamberlain tomando un rebote.
+    Se usa en: Récords: rebotes de carrera.
+
+68. record-hakeem-tapones.jpg
+    Qué buscar: Fotografía de Hakeem Olajuwon defendiendo cerca del aro.
+    Se usa en: Récords: tapones de carrera.
+
+69. record-curry-triples.jpg
+    Qué buscar: Fotografía de Stephen Curry lanzando un triple en un partido.
+    Se usa en: Récords: triples convertidos de carrera.
+
+70. record-westbrook-triples-dobles.jpg
+    Qué buscar: Fotografía de Russell Westbrook celebrando un triple-doble.
+    Se usa en: Récords: triples-dobles de carrera.
+
+
+CÓMO SE JUEGA
+71. reglas-cancha-completa.jpg
+    Qué buscar: Diagrama claro de una cancha de básquet con líneas, zonas y medidas.
+    Se usa en: Cómo se juega: dimensiones y zonas.
+
+72. reglas-posiciones.jpg
+    Qué buscar: Imagen explicativa de las cinco posiciones de básquet en una cancha.
+    Se usa en: Cómo se juega: posiciones.
+
+73. reglas-reloj-posesion.jpg
+    Qué buscar: Fotografía o esquema del reloj de posesión de 24 segundos.
+    Se usa en: Cómo se juega: posesión y reloj.
+
+74. reglas-puntuacion.jpg
+    Qué buscar: Esquema visual de tiros de dos, tres puntos y tiros libres.
+    Se usa en: Cómo se juega: puntuación.
+
+75. reglas-infracciones.jpg
+    Qué buscar: Ilustración de una infracción de pasos, doble drible o pie.
+    Se usa en: Cómo se juega: infracciones.
+
+76. reglas-defensa.jpg
+    Qué buscar: Fotografía de una situación defensiva de básquet cinco contra cinco.
+    Se usa en: Cómo se juega: defensa.
+
+
+GALERÍA
+77. galeria-jordan-fadeaway.jpg
+    Qué buscar: Foto icónica de Michael Jordan ejecutando un lanzamiento en suspensión.
+    Se usa en: Galería: leyendas.
+
+78. galeria-kobe-81-puntos.jpg
+    Qué buscar: Foto de Kobe Bryant durante el partido de 81 puntos.
+    Se usa en: Galería: actuaciones individuales.
+
+79. galeria-lebron-tapon-2016.jpg
+    Qué buscar: Foto del tapón de LeBron James a Andre Iguodala en las Finales de 2016.
+    Se usa en: Galería: jugadas decisivas.
+
+80. galeria-curry-triple-finales.jpg
+    Qué buscar: Foto de Stephen Curry lanzando un triple en una final.
+    Se usa en: Galería: lanzamientos.
+
+81. galeria-magic-pase.jpg
+    Qué buscar: Foto de Magic Johnson realizando un pase característico.
+    Se usa en: Galería: talento y creatividad.
+
+82. galeria-bird-robo.jpg
+    Qué buscar: Foto de Larry Bird anticipando un pase o recuperando una pelota.
+    Se usa en: Galería: lectura de juego.
+
+83. galeria-iverson-cruce.jpg
+    Qué buscar: Foto de Allen Iverson realizando un crossover.
+    Se usa en: Galería: manejo de balón.
+
+84. galeria-shaq-mate.jpg
+    Qué buscar: Foto de Shaquille O’Neal realizando una volcada.
+    Se usa en: Galería: potencia.
+
+85. galeria-dirk-2011.jpg
+    Qué buscar: Foto de Dirk Nowitzki levantando el trofeo de 2011.
+    Se usa en: Galería: campeones.
+
+86. galeria-ray-allen-2013.jpg
+    Qué buscar: Foto del triple de Ray Allen en las Finales de 2013.
+    Se usa en: Galería: tiros decisivos.
+
+87. galeria-kawhi-2019.jpg
+    Qué buscar: Foto del lanzamiento ganador de Kawhi Leonard en 2019 ante Philadelphia.
+    Se usa en: Galería: momentos decisivos.
+
+88. galeria-giannis-2021.jpg
+    Qué buscar: Foto de Giannis Antetokounmpo celebrando el título de 2021.
+    Se usa en: Galería: campeones.
+
+89. galeria-jokic-2023.jpg
+    Qué buscar: Foto de Nikola Jokić con el trofeo de campeón de 2023.
+    Se usa en: Galería: campeones.
+
+90. galeria-boston-2024.jpg
+    Qué buscar: Foto de Detroit Pistons celebrando uno de sus campeonatos de fines de los años ochenta.
+    Se usa en: Galería: campeones.
+
+91. galeria-okc-2025.jpg
+    Qué buscar: Foto de Oklahoma City Thunder celebrando el campeonato de 2025.
+    Se usa en: Galería: campeones.
+
+92. galeria-knicks-2026.jpg
+    Qué buscar: Foto de New York Knicks celebrando el campeonato de 2026.
+    Se usa en: Galería: campeones.
+
+93. galeria-vince-carter-dunk.jpg
+    Qué buscar: Foto de Vince Carter en el concurso de volcadas de 2000.
+    Se usa en: Galería: volcadas.
+
+94. galeria-wade-2006.jpg
+    Qué buscar: Foto de Dwyane Wade durante las Finales de 2006.
+    Se usa en: Galería: actuaciones en finales.
+
+95. galeria-kobe-2009.jpg
+    Qué buscar: Foto de Kobe Bryant levantando el trofeo de campeón en 2009.
+    Se usa en: Galería: campeones.
+
+96. galeria-jordan-1998.jpg
+    Qué buscar: Foto de Michael Jordan en las Finales de 1998, distinta al retrato de jugadores.
+    Se usa en: Galería: momentos históricos.
+
+
+JUGADORES PROMESA
+97. promesa-cooper-flagg.jpg
+    Qué buscar: Fotografía de Cooper Flagg con Dallas Mavericks.
+    Se usa en: Jugadores promesa: Rookie of the Year 2026.
+
+98. promesa-vj-edgecombe.jpg
+    Qué buscar: Fotografía de VJ Edgecombe durante un partido NBA.
+    Se usa en: Jugadores promesa: primera temporada.
+
+99. promesa-dylan-harper.jpg
+    Qué buscar: Fotografía de Dylan Harper durante un partido NBA.
+    Se usa en: Jugadores promesa: primera temporada.
+
+NOTAS
+- El logo de la NBA se repite en la cabecera porque identifica la navegación del sitio.
+- Cada ficha de equipo tiene su propio logo. No reemplaces un logo por el de otra franquicia.
+- Las fotos de la galería son distintas de las imágenes de las fichas de jugadores, récords y dinastías.
+- Si una imagen no aparece, verificá el nombre del archivo, la extensión y que esté guardada dentro de img/.
