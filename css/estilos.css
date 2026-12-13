@@ -25,7 +25,7 @@ img { max-width: 100%; }
 [hidden] { display: none !important; }
 .saltear { position: absolute; left: -9999px; top: 8px; z-index: 2000; background: #fff; color: #000; padding: .6rem 1rem; }
 .saltear:focus { left: 8px; }
-.encabezado-sitio { position: sticky; top: 0; z-index: 1020; background: rgba(8,9,12,.96); border-bottom: 1px solid var(--borde); backdrop-filter: blur(12px); }
+.encabezado-sitio { position: sticky; top: 0; z-index: 1020; background: rgba(8,9,12,.96); border-bottom: 1px solid var(--borde); }
 .contenedor-encabezado { min-height: 76px; padding: .45rem clamp(1rem, 4vw, 3.5rem); display: flex; align-items: center; justify-content: space-between; }
 .marca { display: inline-flex; align-items: center; gap: .7rem; color: var(--blanco); font-weight: 900; font-size: 1.25rem; letter-spacing: .08em; }
 .marca:hover { color: #fff; }
