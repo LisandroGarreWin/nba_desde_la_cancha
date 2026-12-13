@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const formulario = document.getElementById("formularioContacto");
     if (!formulario) return;
 
-    const EMAIL_DESTINO = "LISANDROGARRE@GMAIL:COM";
+    const EMAIL_DESTINO = "lisandrogarre@gmail.com";
 
     const campos = {
         nombre: document.getElementById("nombre"),
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        if (EMAIL_DESTINO === "TU_CORREO@EJEMPLO.COM") {
+        if (EMAIL_DESTINO === "lisandrogarre@gmail.com") {
             estado.textContent = "Los datos son válidos. Para activar el envío, reemplazá EMAIL_DESTINO en js/formulario.js por tu correo y confirmá el primer mensaje de FormSubmit.";
             return;
         }
