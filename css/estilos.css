@@ -29,7 +29,7 @@ img { max-width: 100%; }
 .contenedor-encabezado { min-height: 76px; padding: .45rem clamp(1rem, 4vw, 3.5rem); display: flex; align-items: center; justify-content: space-between; }
 .marca { display: inline-flex; align-items: center; gap: .7rem; color: var(--blanco); font-weight: 900; font-size: 1.25rem; letter-spacing: .08em; }
 .marca:hover { color: #fff; }
-.marca img { width: 35px; height: 52px; object-fit: contain; }
+.marca img { width: auto; height: 42px; margin: 4px 0; display: block; }
 .marca small { display: block; color: var(--gris); font-size: .55rem; letter-spacing: .18em; line-height: 1.2; }
 .boton-menu { width: 48px; height: 44px; border: 1px solid var(--borde); border-radius: 8px; background: #141820; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
 .boton-menu span { width: 21px; height: 2px; background: #fff; display: block; transition: transform .2s ease; }
