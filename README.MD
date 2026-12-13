@@ -18,9 +18,9 @@ Institución: Universidad Nacional de las Artes (UNA).
 
 Enlaces
 
-Sitio publicado: [Agregar enlace]
+Sitio publicado: https://lisandrogarrewin.github.io/nba_desde_la_cancha/
 
-Repositorio GitHub: [Agregar enlace]
+Repositorio GitHub:(https://github.com/LisandroGarreWin/nba_desde_la_cancha)
 
 Tecnologías utilizadas
 
