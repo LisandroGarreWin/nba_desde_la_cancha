@@ -144,6 +144,7 @@ img { max-width: 100%; }
 .formulario-nba .form-control::placeholder { color: #8892a1; }
 .formulario-nba .invalid-feedback { color: #ff969e; }
 .formulario-nba .is-invalid { border-color: #e55360; }
+.formulario-nba .invalid-feedback:not(:empty) { display: block; }
 .contador-caracteres { color: var(--gris); margin-top: .35rem; }
 .estado-formulario { min-height: 1.5rem; color: #f1d18a; }
 .estado-formulario.error-envio { color: #ff969e; }

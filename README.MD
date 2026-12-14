@@ -32,33 +32,33 @@ Bootstrap 5.3.3: framework CSS utilizado para la composición, la grilla respons
 
 JavaScript: programación de las funcionalidades e interacciones del proyecto.
 
-Bootstrap Bundle: librería JavaScript utilizada para el funcionamiento de componentes como el menú desplegable, las ventanas modales, el carrusel y las notificaciones.
+Bootstrap Bundle: librería JavaScript utilizada para el funcionamiento de componentes como el menú desplegable y las ventanas modales.
 
-Google Fonts: utilización de las tipografías Barlow Condensed e Inter.
+Google Fonts: utilización de las tipografías Arial/Helvetica.
 
 FormSubmit: servicio externo previsto para gestionar el envío del formulario de contacto.
 
 Organización del sitio
 
-El proyecto cuenta con 17 páginas HTML organizadas en diferentes categorías:
+El proyecto cuenta con 15 páginas HTML aparte de index organizadas en diferentes categorías:
 
 Liga: Historia, Reglas, Equipos, Conferencia Este y Conferencia Oeste.
 
-Talento: Jugadores, Estrellas actuales y Leyendas.
+Talento: Jugadores destacados, jugadores promesa y MVP.
 
-Archivo: Récords, Estadísticas, Campeones y Cultura.
+Archivo: Récords, Campeones y Dinastias.
 
 Secciones complementarias: Galería, Juego, Contacto y Autor.
 
 Funcionalidades principales
 
-Menú de navegación adaptable a distintos tamaños de pantalla, con secciones desplegables.
+Menú de navegación adaptable a distintos tamaños de pantalla, panel lateral con dos listas.
 
-Botón interactivo de datos curiosos, con información relacionada con cada página.
+Botón interactivo de datos curiosos, salen al azar de una lista de 30 datos que luego se repiten.
 
-Galería de imágenes con filtros por categorías, ventanas modales y carrusel.
+Galería de imágenes con filtros por categorías y ventanas modales.
 
-Juego de preguntas y respuestas sobre la NBA, con preguntas aleatorias, temporizador, pistas, puntaje y registro del mejor resultado.
+Juego de preguntas y respuestas sobre la NBA, con preguntas aleatorias, temporizador y puntaje.
 
 Formulario de contacto con validación de los campos y conexión prevista con FormSubmit.
 
